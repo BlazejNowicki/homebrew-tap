@@ -1,6 +1,6 @@
 cask "simpletile" do
-  version "0.1.1"
-  sha256 "5a385136a37f5a5db369edb3c10aa0d60b62c8a5152beddafb43ba7c978591d5"
+  version "0.2.0"
+  sha256 "9b3357b038232863c2f26f72d2a442bb70b6ea34f4b55387ee16df106da2281f"
 
   url "https://github.com/BlazejNowicki/simpletile/releases/download/v#{version}/SimpleTile-#{version}.zip"
   name "SimpleTile"
